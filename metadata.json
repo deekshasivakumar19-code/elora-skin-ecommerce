@@ -1,0 +1,6 @@
+{
+  "name": "ÉLORA SKIN",
+  "description": "ÉLORA SKIN — The Art of Beautiful Skin. Luxury botanical skincare and thoughtful daily rituals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
